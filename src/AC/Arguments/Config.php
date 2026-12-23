@@ -56,7 +56,7 @@ class Config
         return $this;
     }
 
-    public function composeUrl($url = null, $base = null, $key = null, array $userPass = null, $isHashed = true)
+    public function composeUrl($url = null, $base = null, $key = null, ?array $userPass = null, $isHashed = true)
     {
         $url = $url ? $url : $this->getUrl();
         if (strstr($url,'/api.php?'))

@@ -18,7 +18,7 @@
         "phpunit/phpunit": "4.4.*"
     },
     "require": {
-        "php": ">=5.3.0",
+        "php": ">=8.1",
         "lib-curl": "*"
     }
 }

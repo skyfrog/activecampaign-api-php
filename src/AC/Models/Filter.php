@@ -142,7 +142,7 @@ class Filter extends Base
      * @param array $modes = null
      * @return $this
      */
-    public function setFields(array $fields, array $modes = null)
+    public function setFields(array $fields, ?array $modes = null)
     {
         if ($modes)
             $this->modes = $modes;

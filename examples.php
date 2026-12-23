@@ -2,6 +2,8 @@
 use AC\ActiveCampaign;
 use AC\Arguments\Config;
 include 'src/AC/config.php';
+// __autoload() was removed in PHP 8.0; the function below is declared at file level, so it can be registered here.
+spl_autoload_register('ac_examples_autoload');
 $conf = new Config(
 	array(
 		'url'	=>  'yourURL',
@@ -155,7 +157,7 @@ $conf = new Config(
 	print_r($campaign_report_totals);
 	echo "</pre>";
 
-function __autoload($class)
+function ac_examples_autoload($class)
 {
 	$ns = explode('\\', $class);
 	if ($ns[0] == 'AC')

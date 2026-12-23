@@ -35,7 +35,7 @@ class Campaign extends ActiveCampaign
      * @param array $params
      * @return array
      */
-    public function getAllCampaigns(array $params = null)
+    public function getAllCampaigns(?array $params = null)
     {
         $paginator = new CampaignPaginator();
         if ($params)

@@ -24,7 +24,7 @@ class Action
 
     protected $full = false;
 
-    public function __construct(array $set = array(), Config $conf = null)
+    public function __construct(array $set = array(), ?Config $conf = null)
     {
         if ($conf)
         {//set defaults

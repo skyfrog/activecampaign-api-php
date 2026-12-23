@@ -288,7 +288,7 @@ class CampaignPaginator extends Base implements Paginator
     /**
      * @return array
      */
-    public function toArray()
+    public function toArray($full = false)
     {
         $array = array(
             'offset' => $this->getOffset(),

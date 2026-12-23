@@ -23,7 +23,7 @@ class Connector
         'tracking_event_list'
     );
 
-    function __construct(Config $conf = null, $debug = false)
+    function __construct(?Config $conf = null, $debug = false)
     {
         $this->config = $conf;
         if ($conf instanceof Config)
@@ -357,7 +357,6 @@ class Connector
         {
             $this->dbg($httpCode, 1, "pre", "Description: Response HTTP code");
         }
-        curl_close($request);
         $debug_str1[] = 'curl_close($ch);';
         if ($this->debug)
         {
@@ -683,7 +682,6 @@ class Connector
         {
             $this->dbg($http_code, 1, "pre", "Description: Response HTTP code");
         }
-        curl_close($request);
         $debug_str1 .= "curl_close(\$ch);\n";
         $object = json_decode($response);
         if ($this->debug)

@@ -398,7 +398,7 @@ class Contact extends ActiveCampaign
         return $resp;
     }
 
-    public function getContactsPaginator(array $limit = null, $filter = '0')
+    public function getContactsPaginator(?array $limit = null, $filter = '0')
     {
         $pKey = $filter ? (string) $filter : 'default';
         if ($this->paginator[$pKey]['limit'] == -1)
